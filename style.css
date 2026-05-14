@@ -1,0 +1,111 @@
+/* style.css - shared styles + button styles (from your snippet) */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+
+:root{
+  --glass-bg: rgba(255,255,255,0.12);
+  --card-radius: 1rem;
+  --accent1: #ff512f;
+  --accent2: #dd2476;
+}
+
+/* Page background containers */
+.app-center {
+  min-height: 100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:2rem;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Glass card */
+.card-glass {
+  background: var(--glass-bg);
+  backdrop-filter: blur(8px);
+  border-radius: var(--card-radius);
+  padding: 1.6rem;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+  width:100%;
+  max-width:520px;
+}
+
+/* Titles */
+.h1 {
+  font-weight:700;
+  color: #fff;
+  margin-bottom:0.6rem;
+}
+
+/* Gradient button */
+.btn-grad {
+  background: linear-gradient(45deg, var(--accent1), var(--accent2));
+  color:#fff;
+  border:0;
+  font-weight:600;
+  border-radius: .75rem;
+  padding: .6rem 1rem;
+}
+.btn-grad:active { transform: translateY(1px); }
+
+/* List item style for candidates */
+.list-group-item {
+  background: rgba(255,255,255,0.18);
+  border:none;
+  border-radius: .75rem;
+  margin-bottom: .5rem;
+  font-weight:600;
+  color:#fff;
+}
+
+/* labels and muted text */
+.text-muted-light { color: rgba(255,255,255,0.8); }
+
+/* From Uiverse snippet (button + input visuals) */
+.form {
+  background-color: #15172b;
+  border-radius: 20px;
+  box-sizing: border-box;
+  /* optional height */
+  padding: 20px;
+  width: 100%;
+}
+
+.input {
+  background-color: #303245;
+  border-radius: 12px;
+  border: 0;
+  box-sizing: border-box;
+  color: #eee;
+  font-size: 16px;
+  height: 44px;
+  outline: 0;
+  padding: 6px 14px;
+  width: 100%;
+}
+
+.iLabel {
+  color: #c9c9d6;
+}
+
+/* submit class from your snippet */
+.submit {
+  background-color: #08d;
+  border-radius: 12px;
+  border: 0;
+  box-sizing: border-box;
+  color: #eee;
+  cursor: pointer;
+  font-size: 18px;
+  height: 50px;
+  margin-top: 18px;
+  text-align: center;
+  width: 100%;
+}
+.submit:active { background-color: #06b; }
+/* small helpers */
+.mt-1 { margin-top: .5rem; }
+.mt-2 { margin-top: 1rem; }
+.mb-1 { margin-bottom: .5rem; }
+.text-center-white { color: #fff; text-align:center; }
+.container-small { max-width:720px; margin: 0 auto; }

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>E-Voting — Login</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body { background: linear-gradient(135deg,#0f2027,#203a43,#2c5364); }
+  </style>
+</head>
+<body>
+  <div class="app-center">
+    <div class="card-glass form">
+      <h2 class="h1 text-center-white">E-Voting — Voter Login</h2>
+
+      <form method="post" action="login.php">
+        <div class="mb-2">
+          <label class="iLabel">User</label>
+          <input name="user" class="input mt-1" placeholder="e.g. voter1" required />
+        </div>
+
+        <div class="mb-2">
+          <label class="iLabel">Password</label>
+          <input name="password" type="password" class="input mt-1" placeholder="password" required />
+        </div>
+
+        <button type="submit" class="btn-grad mt-2">Login & Vote</button>
+      </form>
+
+      <div class="mt-2 text-center">
+        <a href="register.php" class="text-muted-light">New voter? Register here</a>
+        <span style="display:inline-block; width:12px;"></span>
+        <a href="admin.php" class="text-muted-light">Admin</a>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
